@@ -1,6 +1,6 @@
 cask "media-overlay" do
-  version "0.4.0"
-  sha256 "2fdf12f9e24607719f993c9a5b60c08efc69cbefd8f417ab7d215fafde9496e0"
+  version "0.5.0"
+  sha256 "a7afd9cef5d13b1e2a9c788d9b857ab17e7fca4f567b896601ec1e5740147217"
 
   url "https://github.com/dionatanlaranjeira/media-overlay-releases/releases/download/v#{version}/MediaOverlay-#{version}.zip"
   name "Media Overlay"
